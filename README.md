@@ -1,7 +1,7 @@
 # MSM Unify global homepage
 
 The global brand homepage for MSM Unify, with a page for each nation.
-Preview: https://msm-unify-global.vercel.app (set to noindex, not yet cleared for launch).
+Preview: https://msm-unify-global.vercel.app
 
 Plain HTML, CSS and JavaScript. There is no build step apart from the nation pages.
 
